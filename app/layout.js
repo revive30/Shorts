@@ -1,14 +1,10 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'SHORTORY — AI Shopping Shorts',
-  description: 'Shopping shorts reference discovery and creation workspace'
+  title: 'SHORTORY — YouTube Shorts Finder',
+  description: 'Find real YouTube reference videos for shopping shorts'
 }
 
 export default function RootLayout({ children }) {
-  return (
-    <html lang="ko">
-      <body>{children}</body>
-    </html>
-  )
+  return <html lang="ko"><body>{children}</body></html>
 }
