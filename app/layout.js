@@ -1,4 +1,6 @@
 import './globals.css'
+import './analysis.css'
+import './summary.css'
 
 export const metadata = {
   title: 'SHORTORY — YouTube Shorts Finder',

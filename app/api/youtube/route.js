@@ -72,6 +72,7 @@ export async function GET(req) {
       return {
         id: v.id,
         title: v.snippet?.title || '',
+        description: v.snippet?.description || '',
         channel: v.snippet?.channelTitle || '',
         thumbnail: v.snippet?.thumbnails?.high?.url || v.snippet?.thumbnails?.medium?.url || '',
         views: Number(v.statistics?.viewCount || 0),
