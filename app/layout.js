@@ -1,8 +1,8 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Shortory — AI Shopping Shorts',
-  description: 'AI shopping shorts creation workspace'
+  title: 'SHORTORY — AI Shopping Shorts',
+  description: 'Shopping shorts reference discovery and creation workspace'
 }
 
 export default function RootLayout({ children }) {
